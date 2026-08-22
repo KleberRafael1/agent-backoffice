@@ -1,0 +1,24 @@
+# Variáveis de ambiente e credenciais
+.env
+.env.*
+!.env.exemplo
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env/
+
+# Google ADK
+.adk/
+
+# Bancos locais
+chroma_db/
+
+# Logs
+*.log
+
+# Arquivos temporários
+*.tmp
+*.bak
